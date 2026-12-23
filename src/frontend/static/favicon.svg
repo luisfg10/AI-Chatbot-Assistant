@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="240"
+     height="240"
+     viewBox="0 0 240 240">
+<polygon
+            points="120,120 131.69798031837902,163.65745689413126 120,230"
+            fill="#E0A84A"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120,120 108.30201968162098,163.65745689413126 120,230"
+            fill="none"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 151.9595,151.9595 175.0,215.2628"
+            fill="#E0A84A"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 131.698,163.6575 175.0,215.2628"
+            fill="none"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 163.6575,131.698 215.2628,175.0"
+            fill="#E0A84A"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 151.9595,151.9595 215.2628,175.0"
+            fill="none"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 163.6575,108.30199999999999 230.0,120.0"
+            fill="#E0A84A"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 163.6575,131.698 230.0,120.0"
+            fill="none"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 151.9595,88.04050000000001 215.2628,65.0"
+            fill="#E0A84A"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 163.6575,108.30199999999999 215.2628,65.0"
+            fill="none"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 131.698,76.3425 175.0,24.7372"
+            fill="#E0A84A"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 151.9595,88.04050000000001 175.0,24.7372"
+            fill="none"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 108.30199999999999,76.3425 120.0,10.0"
+            fill="#E0A84A"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 131.698,76.3425 120.0,10.0"
+            fill="none"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 88.04050000000001,88.04050000000001 65.0,24.7372"
+            fill="#E0A84A"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 108.30199999999999,76.3425 65.0,24.7372"
+            fill="none"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 76.3425,108.30199999999999 24.7372,65.0"
+            fill="#E0A84A"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 88.04050000000001,88.04050000000001 24.7372,65.0"
+            fill="none"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 76.3425,131.698 10.0,120.0"
+            fill="#E0A84A"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 76.3425,108.30199999999999 10.0,120.0"
+            fill="none"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 88.04050000000001,151.9595 24.7372,175.0"
+            fill="#E0A84A"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 76.3425,131.698 24.7372,175.0"
+            fill="none"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 108.30199999999999,163.6575 65.0,215.2628"
+            fill="#E0A84A"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        <polygon
+            points="120.0,120.0 88.04050000000001,151.9595 65.0,215.2628"
+            fill="none"
+            stroke="#E0A84A"
+            stroke-width="1" 
+        />
+        
+</svg>
